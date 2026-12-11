@@ -1,0 +1,14 @@
+{
+  "Name": "site-html-policy",
+  "Comment": "Short TTL for HTML so content updates show up quickly",
+  "MinTTL": 1,
+  "DefaultTTL": 300,
+  "MaxTTL": 86400,
+  "ParametersInCacheKeyAndForwardedToOrigin": {
+    "EnableAcceptEncodingGzip": true,
+    "EnableAcceptEncodingBrotli": true,
+    "HeadersConfig": { "HeaderBehavior": "none" },
+    "CookiesConfig": { "CookieBehavior": "none" },
+    "QueryStringsConfig": { "QueryStringBehavior": "none" }
+  }
+}
